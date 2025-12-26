@@ -35,7 +35,7 @@ function Products(){
             <div className='products_container'>
                 <Filters/>
                 <div className='products_content'>
-                    <ProductCard
+                    <ProductsCard
                           data={data}
                           />
                 </div>
